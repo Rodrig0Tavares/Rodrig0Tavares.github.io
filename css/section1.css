@@ -1,0 +1,91 @@
+.formacao{
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  max-width: 1400px;
+  margin: 40px auto;
+  gap: 10px;
+}
+
+.formacao h1{
+  font-size: 80px;
+  font-family: "Black Ops One";
+  color: #8f8f8f;
+  text-align: end;
+  align-self: center;
+}
+
+.info_formacao{
+  display: grid;
+  padding: 20px;
+}
+
+
+.info_formacao ul li{
+  display: grid;
+  grid-template-columns: auto 1fr;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  gap: 10px;
+  border-left: 4px solid red;
+  transition: .3s;
+}
+
+.info_formacao ul li:hover{
+  cursor: pointer;
+}
+
+
+.info_formacao ul li:nth-child(odd){
+  background: #3d3d3d;
+}
+
+.info_formacao ul li h2{
+  color: #aaa9a9;
+  font-family: "Black Ops One";
+}
+
+
+
+.info_formacao ul li h2 span{
+  color: #8f8f8f;
+  font-size: 20px;
+  text-decoration: underline;
+}
+
+.info_formacao ul li h3{
+  color: white;
+  font-size: 14px;
+  grid-column: 2/3;
+}
+
+.info_formacao ul li p{
+  grid-column: 2/3;
+  color: #aaa9a9;
+  font-size: 14px;
+}
+
+.habilidades_aprendidas{
+  grid-column: 2/3;
+  display: flex;
+  gap: 10px;
+}
+
+.habilidades_aprendidas p{
+  background: #797979;
+  color: white;
+  font-weight: bold;
+  padding: 0.12rem 0.7rem;
+  display: inline-block;
+  border-radius: 4px;
+}
+
+@media (max-width: 800px) {
+  .formacao{
+    grid-template-columns: 1fr;
+  }
+
+  .formacao h1{
+    text-align: center;
+  }
+}

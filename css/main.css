@@ -1,0 +1,92 @@
+.quem-sou-eu{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1400px;
+  margin: 40px auto;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.conteudo-quem-sou-eu{
+  font-family: "Black Ops One";
+  background: #3d3d3d;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 5px 10px 10px red;
+  display: grid;
+  gap: 5px;
+}
+
+.imagemMascote{
+  display: grid;
+  position: relative;
+  z-index: 0;
+  object-fit: cover;
+  height: auto;
+}
+
+.imagemMascote::before{
+  content: "TITOCODES";
+  position: absolute;
+  color: white;
+  letter-spacing: 4px;
+  z-index: 1;
+  text-decoration: underline;
+  align-self: end;
+  justify-self: end;
+  font-family: "Black Ops One";
+  font-size: 32px;
+  bottom: 60px;
+  right: 50px;
+}
+
+.conteudo-quem-sou-eu h1{
+  color: #ccc;
+  font-size: 52px;
+}
+
+.conteudo-quem-sou-eu h1 span{
+  color: red;
+  text-decoration: underline;
+  letter-spacing: 5px;
+}
+
+.conteudo-quem-sou-eu p{
+  color: #8f8f8f;
+  font-size: 18px;
+}
+
+.conteudo-quem-sou-eu p span{
+  color: #ccc;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.entrarContato{
+  background: red;
+  color: #ccc;
+  padding: 1rem 1.2rem;
+  border-radius: 5px;
+  display: inline-block;
+  justify-self: start;
+  transition: .3s;
+}
+
+.entrarContato:hover{
+  background: #970101;
+  color: white;
+}
+
+@media (max-width: 800px){
+
+  .quem-sou-eu{
+    grid-template-columns: 1fr;
+    margin: 2rem 2rem;
+  }
+
+  .imagemMascote{
+    display: none;
+  }
+}
